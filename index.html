@@ -1,20 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>المحامي بلال رباح مجيد النداوي | محامٍ ومستشار قانوني</title>
-  <meta name="description" content="المحامي بلال رباح مجيد النداوي - محامٍ ومستشار قانوني في بغداد، العراق. خدماته: مدني، عقاري، أحوال شخصية، تجاري، جنائي، إداري.">
+
+  <meta name="description" content="المحامي بلال رباح مجيد النداوي - محامٍ ومستشار قانوني في بغداد، العراق. خدمات قانونية في القضايا المدنية والعقارية والأحوال الشخصية والتجارية والجنائية والإدارية.">
+
+  <meta name="keywords" content="المحامي بلال رباح مجيد النداوي، المحامي بلال النداوي، محامي بغداد، محامي العراق، مستشار قانوني">
+
+  <meta name="author" content="بلال رباح مجيد النداوي">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://bilalrabah.github.io/lawyer-bilal/">
+
   <link rel="stylesheet" href="style.css">
+
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
   <style>
-    /* نفس الـ style السابق مع تأكيد دعم 6 مقالات */
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
+
     body {
       font-family: 'Cairo', 'Tahoma', 'Arial', sans-serif;
       background: #f8fafc;
@@ -22,24 +37,27 @@
       line-height: 1.7;
       scroll-behavior: smooth;
     }
+
     :root {
       --primary-dark: #0a1c2f;
       --primary-gold: #c6a15b;
       --primary-gold-light: #dcb876;
-      --shadow-sm: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
-      --shadow-md: 0 20px 25px -12px rgba(0, 0, 0, 0.08);
+      --shadow-sm: 0 10px 25px -5px rgba(0,0,0,0.05);
+      --shadow-md: 0 20px 25px -12px rgba(0,0,0,0.08);
       --transition: all 0.3s ease;
     }
+
     .navbar {
-      background: rgba(10, 28, 47, 0.95);
+      background: rgba(10,28,47,0.95);
       backdrop-filter: blur(10px);
       padding: 1rem 2rem;
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
-      border-bottom: 1px solid rgba(198, 161, 91, 0.3);
+      box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+      border-bottom: 1px solid rgba(198,161,91,0.3);
     }
+
     .nav-container {
       max-width: 1300px;
       margin: 0 auto;
@@ -49,34 +67,43 @@
       flex-wrap: wrap;
       gap: 1rem;
     }
+
     .logo h2 {
       color: var(--primary-gold);
       font-size: 1.6rem;
       font-weight: 700;
     }
+
     .logo span {
       color: white;
       font-weight: 500;
       font-size: 0.9rem;
       display: block;
     }
+
     .nav-links {
       display: flex;
-      gap: 1.8rem;
+      gap: 1.5rem;
       flex-wrap: wrap;
     }
+
     .nav-links a {
       color: #f1f5f9;
       text-decoration: none;
       font-weight: 600;
       transition: var(--transition);
     }
-    .nav-links a:hover { color: var(--primary-gold); }
+
+    .nav-links a:hover {
+      color: var(--primary-gold);
+    }
+
     .hero {
-      background: linear-gradient(125deg, #0a1c2f 0%, #153456 100%);
+      background: linear-gradient(125deg,#0a1c2f 0%,#153456 100%);
       padding: 4rem 2rem;
       position: relative;
     }
+
     .hero-container {
       max-width: 1200px;
       margin: 0 auto;
@@ -86,8 +113,18 @@
       flex-wrap: wrap;
       gap: 2rem;
     }
-    .hero-text { flex: 1; color: white; }
-    .hero-text h1 { font-size: 2.8rem; font-weight: 800; margin-bottom: 1rem; }
+
+    .hero-text {
+      flex: 1;
+      color: white;
+    }
+
+    .hero-text h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
     .badge {
       background: var(--primary-gold);
       display: inline-block;
@@ -98,6 +135,7 @@
       margin-bottom: 1.2rem;
       color: #0a1c2f;
     }
+
     .hero-btn {
       background: var(--primary-gold);
       padding: 0.9rem 2rem;
@@ -109,8 +147,14 @@
       gap: 10px;
       text-decoration: none;
       transition: var(--transition);
+      margin-top: 1.2rem;
     }
-    .hero-btn:hover { background: #b88b3c; transform: translateY(-3px); }
+
+    .hero-btn:hover {
+      background: #b88b3c;
+      transform: translateY(-3px);
+    }
+
     .profile-img {
       width: 260px;
       height: 260px;
@@ -119,16 +163,28 @@
       border: 5px solid var(--primary-gold);
       box-shadow: 0 20px 30px -10px rgba(0,0,0,0.3);
     }
-    .container { max-width: 1300px; margin: 0 auto; padding: 2rem 2rem; }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .container section {
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 110px;
+    }
+
     .section-title {
       font-size: 2rem;
       font-weight: 800;
       color: #0a1c2f;
       border-right: 5px solid var(--primary-gold);
       padding-right: 1rem;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2rem;
       display: inline-block;
     }
+
     .about-text {
       background: white;
       padding: 2rem;
@@ -136,11 +192,13 @@
       box-shadow: var(--shadow-sm);
       font-size: 1.1rem;
     }
+
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fill,minmax(210px,1fr));
       gap: 1.8rem;
     }
+
     .service-card {
       background: white;
       border-radius: 24px;
@@ -150,14 +208,31 @@
       box-shadow: var(--shadow-sm);
       border-bottom: 3px solid transparent;
     }
-    .service-card i { font-size: 2.8rem; color: var(--primary-gold); margin-bottom: 1rem; }
-    .service-card h3 { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; }
-    .service-card:hover { transform: translateY(-8px); border-bottom-color: var(--primary-gold); box-shadow: var(--shadow-md); }
+
+    .service-card i {
+      font-size: 2.8rem;
+      color: var(--primary-gold);
+      margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-bottom-color: var(--primary-gold);
+      box-shadow: var(--shadow-md);
+    }
+
     .articles-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill,minmax(280px,1fr));
       gap: 2rem;
     }
+
     .article-card {
       background: white;
       border-radius: 24px;
@@ -165,20 +240,86 @@
       box-shadow: var(--shadow-sm);
       transition: var(--transition);
     }
-    .article-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
-    .article-content { padding: 1.8rem; }
-    .article-icon { font-size: 2.2rem; color: var(--primary-gold); margin-bottom: 1rem; }
+
+    .article-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-content {
+      padding: 1.8rem;
+    }
+
+    .article-icon {
+      font-size: 2.2rem;
+      color: var(--primary-gold);
+      margin-bottom: 1rem;
+    }
+
+    .article-content h3 {
+      margin-bottom: 0.8rem;
+    }
+
+    .media-intro {
+      margin-bottom: 1.5rem;
+      color: #526176;
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 1.5rem;
+    }
+
+    .media-card {
+      background: white;
+      border-radius: 20px;
+      padding: 1.8rem 1.2rem;
+      text-align: center;
+      text-decoration: none;
+      color: #0a1c2f;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #edf0f4;
+      border-bottom: 3px solid var(--primary-gold);
+      transition: var(--transition);
+      display: block;
+    }
+
+    .media-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      background: #fffdf8;
+    }
+
+    .media-card i {
+      color: var(--primary-gold);
+      font-size: 2.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .media-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .media-card span {
+      color: #526176;
+      font-size: 0.9rem;
+    }
+
     .contact-section {
-      background: linear-gradient(110deg, #f9fafc, #ffffff);
+      background: linear-gradient(110deg,#f9fafc,#ffffff);
       border-radius: 32px;
       padding: 2.2rem;
       box-shadow: var(--shadow-sm);
     }
+
     .contact-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
       gap: 1.5rem;
     }
+
     .contact-card {
       background: white;
       border-radius: 28px;
@@ -188,9 +329,27 @@
       gap: 1rem;
       border: 1px solid #eef2f6;
     }
-    .contact-card i { font-size: 2rem; color: var(--primary-gold); width: 45px; }
-    .contact-card .info strong { display: block; font-size: 0.8rem; color: #5b6e8c; }
-    .contact-card .info span, .contact-card .info a { font-size: 1rem; font-weight: 600; color: #0a1c2f; text-decoration: none; }
+
+    .contact-card i {
+      font-size: 2rem;
+      color: var(--primary-gold);
+      width: 45px;
+    }
+
+    .contact-card .info strong {
+      display: block;
+      font-size: 0.8rem;
+      color: #5b6e8c;
+    }
+
+    .contact-card .info span,
+    .contact-card .info a {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0a1c2f;
+      text-decoration: none;
+    }
+
     .btn-mail {
       background: #0a1c2f;
       color: white;
@@ -203,7 +362,12 @@
       gap: 8px;
       transition: 0.2s;
     }
-    .btn-mail:hover { background: var(--primary-gold); color: #0a1c2f; }
+
+    .btn-mail:hover {
+      background: var(--primary-gold);
+      color: #0a1c2f;
+    }
+
     footer {
       background: #0a1c2f;
       color: #cdd9ed;
@@ -211,7 +375,11 @@
       padding: 2rem;
       margin-top: 2.5rem;
     }
-    .footer-gold { color: var(--primary-gold); }
+
+    .footer-gold {
+      color: var(--primary-gold);
+    }
+
     .scroll-top {
       position: fixed;
       bottom: 25px;
@@ -230,195 +398,463 @@
       transition: 0.3s;
       z-index: 99;
     }
-    .scroll-top.show { opacity: 1; visibility: visible; }
-    @media (max-width: 850px) {
-      .hero-container { flex-direction: column; text-align: center; }
-      .hero-text h1 { font-size: 2rem; }
-      .profile-img { width: 200px; height: 200px; }
-      .nav-container { flex-direction: column; }
+
+    .scroll-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @media (max-width:850px) {
+      .hero-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2rem;
+      }
+
+      .profile-img {
+        width: 200px;
+        height: 200px;
+      }
+
+      .nav-container {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width:480px) {
+      .navbar {
+        padding: 1rem;
+      }
+
+      .container {
+        padding: 1.2rem;
+      }
+
+      .hero {
+        padding: 3rem 1.2rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      .about-text {
+        padding: 1.3rem;
+      }
     }
   </style>
 </head>
+
 <body>
 
 <nav class="navbar">
   <div class="nav-container">
+
     <div class="logo">
-      <h2>بلال النداوي <span>محامٍ ومستشار قانوني</span></h2>
+      <h2>بلال النداوي
+        <span>محامٍ ومستشار قانوني</span>
+      </h2>
     </div>
+
     <div class="nav-links">
       <a href="#home">الرئيسية</a>
       <a href="#about">من أنا</a>
       <a href="#services">الخدمات</a>
       <a href="#articles">المقالات</a>
-<a href="#media-coverage">التغطية الإعلامية</a>
-<a href="#contact">التواصل</a>
+      <a href="#media-coverage">التغطية الإعلامية</a>
+      <a href="#contact">التواصل</a>
     </div>
+
   </div>
 </nav>
 
 <header id="home" class="hero">
   <div class="hero-container">
+
     <div class="hero-text">
-      <div class="badge">نقابة المحامين العراقيين - عضو معتمد</div>
+      <div class="badge">نقابة المحامين العراقيين</div>
+
       <h1>المحامي بلال رباح مجيد النداوي</h1>
-      <p>محامٍ ومستشار قانوني في بغداد، خبرة قانونية تمتد لسنوات في مختلف أنواع القضايا والاستشارات القانونية.</p>
-      <a href="#contact" class="hero-btn"><i class="fas fa-phone-alt"></i> تواصل معي الآن</a>
+
+      <p>
+        محامٍ ومستشار قانوني في بغداد، أقدم الخدمات والاستشارات القانونية
+        في مختلف أنواع القضايا وفق القوانين العراقية.
+      </p>
+
+      <a href="#contact" class="hero-btn">
+        <i class="fas fa-phone-alt"></i>
+        تواصل معي الآن
+      </a>
     </div>
+
     <div class="hero-image">
-      <img src="profile.jpg" alt="المحامي بلال رباح مجيد النداوي" class="profile-img">
+      <img src="profile.jpg"
+           alt="المحامي بلال رباح مجيد النداوي"
+           class="profile-img">
     </div>
+
   </div>
 </header>
 
 <div class="container">
+
   <section id="about">
     <h2 class="section-title">من أنا</h2>
+
     <div class="about-text">
-      <p>أنا المحامي <strong>بلال رباح مجيد النداوي</strong>، حاصل على الإجازة في القانون وممارس للمحاماة والاستشارات القانونية في بغداد والعراق. أقدّم خدماتي القانونية بكل نزاهة واحترافية، وأعمل على تحقيق أفضل النتائج لعملائي في مختلف القضايا المدنية، العقارية، الأحوال الشخصية، التجارية، الجنائية والإدارية. أؤمن بأن العدالة والوعي القانوني هما أساس المجتمعات المستقرة، وأسعى لنشر الثقافة القانونية من خلال مقالاتي واستشاراتي.</p>
-      <p style="margin-top: 12px;">عضو في نقابة المحامين العراقيين وأعمل وفق أسمى معايير المهنة. مكتبي مفتوح للجميع لتقديم الاستشارات القانونية الموثوقة.</p>
+      <p>
+        أنا المحامي بلال رباح مجيد النداوي، حاصل على الإجازة في القانون
+        وممارس للمحاماة والاستشارات القانونية في بغداد والعراق.
+        أقدم خدماتي القانونية بكل نزاهة واحترافية، وأعمل على حماية
+        حقوق ومصالح موكليّ في مختلف القضايا المدنية والعقارية
+        والأحوال الشخصية والتجارية والجنائية والإدارية.
+        أؤمن بأن العدالة والوعي القانوني أساس المجتمعات المستقرة،
+        وأسعى إلى نشر الثقافة القانونية من خلال مقالاتي واستشاراتي.
+      </p>
+
+      <p style="margin-top:12px;">
+        عضو في نقابة المحامين العراقيين وأعمل وفق أصول المهنة
+        والضوابط القانونية.
+      </p>
     </div>
   </section>
 
   <section id="services">
     <h2 class="section-title">الخدمات القانونية</h2>
+
     <div class="services-grid">
-      <div class="service-card"><i class="fas fa-gavel"></i><h3>القضايا المدنية</h3><p>المرافعات والدعاوى المدنية وحماية الحقوق</p></div>
-      <div class="service-card"><i class="fas fa-building"></i><h3>القضايا العقارية</h3><p>النزاعات العقارية، التسجيل، الصكوك</p></div>
-      <div class="service-card"><i class="fas fa-heart"></i><h3>الأحوال الشخصية</h3><p>الزواج، الطلاق، الحضانة، النفقة والميراث</p></div>
-      <div class="service-card"><i class="fas fa-chart-line"></i><h3>القضايا التجارية</h3><p>الشركات، العقود التجارية، النزاعات الاقتصادية</p></div>
-      <div class="service-card"><i class="fas fa-handcuffs"></i><h3>القضايا الجنائية</h3><p>الدفاع الجنائي، الجرائم، المخالفات</p></div>
-      <div class="service-card"><i class="fas fa-landmark"></i><h3>القضايا الإدارية</h3><p>الطعون الإدارية، حقوق الموظفين</p></div>
-      <div class="service-card"><i class="fas fa-file-signature"></i><h3>صياغة العقود</h3><p>عقود الزواج، البيع، الشراكة، والمقاولات</p></div>
-      <div class="service-card"><i class="fas fa-balance-scale"></i><h3>الاستشارات القانونية</h3><p>استشارات قانونية دقيقة لحماية مصالحك</p></div>
+
+      <div class="service-card">
+        <i class="fas fa-gavel"></i>
+        <h3>القضايا المدنية</h3>
+        <p>المرافعات والدعاوى المدنية وحماية الحقوق.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-building"></i>
+        <h3>القضايا العقارية</h3>
+        <p>النزاعات العقارية والتسجيل والملكية.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-heart"></i>
+        <h3>الأحوال الشخصية</h3>
+        <p>الزواج والطلاق والحضانة والنفقة والميراث.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>القضايا التجارية</h3>
+        <p>الشركات والعقود التجارية والنزاعات.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-handcuffs"></i>
+        <h3>القضايا الجنائية</h3>
+        <p>الدفاع الجنائي والتمثيل القانوني.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-landmark"></i>
+        <h3>القضايا الإدارية</h3>
+        <p>الطعون الإدارية وحقوق الموظفين.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-file-signature"></i>
+        <h3>صياغة العقود</h3>
+        <p>صياغة ومراجعة العقود والاتفاقيات.</p>
+      </div>
+
+      <div class="service-card">
+        <i class="fas fa-balance-scale"></i>
+        <h3>الاستشارات القانونية</h3>
+        <p>استشارات قانونية لحماية الحقوق والمصالح.</p>
+      </div>
+
     </div>
   </section>
 
-  <!-- قسم المقالات الـ 6 الجديدة -->
   <section id="articles">
     <h2 class="section-title">مقالات قانونية</h2>
+
     <div class="articles-grid">
-      <!-- مقال 1 -->
+
       <div class="article-card">
         <div class="article-content">
-          <div class="article-icon"><i class="fas fa-file-signature"></i></div>
+          <div class="article-icon">
+            <i class="fas fa-file-signature"></i>
+          </div>
           <h3>شروط صحة عقد البيع في القانون العراقي</h3>
-          <p>يشترط لصحة عقد البيع وفق القانون المدني العراقي: التراضي بين الطرفين، أهلية المتعاقدين، محلية العقد (أن لا يكون مخالفاً للنظام العام)، وسبب مشروع. كما يجب أن يكون المبيع معيناً ومملوكاً للبائع. عدم توفر أي شرط يؤدي إلى بطلان العقد أو فساده.</p>
+          <p>
+            يتطلب عقد البيع توافر أركانه وشروطه القانونية،
+            ومنها التراضي والأهلية والمحل والسبب المشروع،
+            مع مراعاة الأحكام الخاصة بتسجيل العقارات.
+          </p>
         </div>
       </div>
-      <!-- مقال 2 -->
+
       <div class="article-card">
         <div class="article-content">
-          <div class="article-icon"><i class="fas fa-female"></i></div>
-          <h3>حقوق المرأة في الأحوال الشخصية بعد التعديلات الأخيرة</h3>
-          <p>أحدث تعديلات قانون الأحوال الشخصية العراقي رقم 188 لسنة 1959 منحت المرأة حقوقاً إضافية، منها: اشتراط توثيق عقد الزواج، أحقية الزوجة في طلب التفريق للضرر، ومساواتها في بعض أحكام الحضانة والنفقة. يُنصح باستشارة قانونية للاستفادة الكاملة من هذه الحقوق.</p>
+          <div class="article-icon">
+            <i class="fas fa-female"></i>
+          </div>
+          <h3>حقوق المرأة في الأحوال الشخصية</h3>
+          <p>
+            يتناول قانون الأحوال الشخصية العراقي رقم 188 لسنة 1959
+            مسائل الزواج والتفريق والحضانة والنفقة والميراث،
+            وتختلف الحقوق بحسب الوقائع والنصوص القانونية النافذة.
+          </p>
         </div>
       </div>
-      <!-- مقال 3 -->
+
       <div class="article-card">
         <div class="article-content">
-          <div class="article-icon"><i class="fas fa-hand-holding-heart"></i></div>
-          <h3>إجراءات رفع دعوى خلع في المحاكم العراقية</h3>
-          <p>الخلع هو حق للزوجة تطلب فيه فسخ عقد الزواج مقابل تنازلها عن حقوقها المالية (كالمهر والمؤخر). الإجراءات: تقديم دعوى إلى محكمة الأحوال الشخصية، إثبات كراهية العشرة، أداء بدل الخلع (عادةً تنازل عن المؤخر). يستغرق الإجراء عدة أشهر وفق جدول المحكمة.</p>
+          <div class="article-icon">
+            <i class="fas fa-hand-holding-heart"></i>
+          </div>
+          <h3>إجراءات التفريق والخلع في المحاكم العراقية</h3>
+          <p>
+            تتطلب دعاوى التفريق والخلع اتباع الإجراءات القانونية
+            أمام محكمة الأحوال الشخصية، وتحديد الحقوق والآثار
+            المترتبة على كل حالة وفق القانون.
+          </p>
         </div>
       </div>
-      <!-- مقال 4 -->
+
       <div class="article-card">
         <div class="article-content">
-          <div class="article-icon"><i class="fas fa-home"></i></div>
-          <h3>أهمية توثيق العقود العقارية لحماية الملكية</h3>
-          <p>تسجيل عقد البيع أو الهبة أو الإيجار طويل الأجل في دائرة التسجيل العقاري يمنح الحماية القانونية الكاملة. العقود غير المسجلة لا تكتسب حجية تجاه الغير، وقد تؤدي إلى نزاعات خطيرة حول الملكية. ننصح بتوكيل محامٍ لمراجعة العقد وتسجيله رسمياً.</p>
+          <div class="article-icon">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3>أهمية توثيق العقود العقارية</h3>
+          <p>
+            إن توثيق التصرفات العقارية لدى دائرة التسجيل العقاري
+            المختصة من أهم وسائل حماية الملكية والحد من النزاعات
+            المتعلقة بالعقارات.
+          </p>
         </div>
       </div>
-      <!-- مقال 5 -->
+
       <div class="article-card">
         <div class="article-content">
-          <div class="article-icon"><i class="fas fa-money-bill-wave"></i></div>
-          <h3>عقوبة الشيك بدون رصيد في قانون العقوبات العراقي</h3>
-          <p>وفقاً لقانون العقوبات رقم 111 لسنة 1969، إصدار شيك بدون رصيد بقصد الاحتيال يعاقب بالحبس (قد يصل إلى 3 سنوات) أو الغرامة المالية. كما أضاف قانون التجارة عقوبات مدنية بتعويض المستفيد. يُنصح المسحوب عليه بسداد قيمة الشيك فوراً لتجنب المساءلة الجزائية.</p>
+          <div class="article-icon">
+            <i class="fas fa-money-bill-wave"></i>
+          </div>
+          <h3>الأحكام القانونية المتعلقة بالشيك</h3>
+          <p>
+            تخضع الشيكات لأحكام قانون التجارة العراقي،
+            وقد تترتب على إصدار الشيك أو الامتناع عن الوفاء به
+            آثار قانونية تختلف بحسب طبيعة الواقعة وأدلتها.
+          </p>
         </div>
       </div>
-      <!-- مقال 6 -->
+
       <div class="article-card">
         <div class="article-content">
-          <div class="article-icon"><i class="fas fa-landmark"></i></div>
-          <h3>كيفية الاعتراض على قرار إداري (دعوى الإلغاء)</h3>
-          <p>لكل متضرر من قرار إداري (كإقالة من وظيفة، سحب ترخيص، فرض غرامة) الحق في إقامة دعوى إلغاء أمام مجلس شورى الدولة خلال 60 يوماً من تاريخ علمه بالقرار. يشترط تقديم مذكرة بأسباب المخالفة للقانون، والأدلة. المحامي يساعد في صياغة الدعوى وقبولها.</p>
+          <div class="article-icon">
+            <i class="fas fa-landmark"></i>
+          </div>
+          <h3>كيفية الطعن في القرار الإداري</h3>
+          <p>
+            يتيح القانون الطعن في القرارات الإدارية وفق
+            الاختصاص والإجراءات والمواعيد القانونية،
+            مع ضرورة بيان أوجه مخالفة القرار للقانون.
+          </p>
         </div>
       </div>
+
+    </div>
+  </section>
+
+  <!-- التغطية الصحفية والإعلامية -->
+
+  <section id="media-coverage">
+    <h2 class="section-title">التغطية الصحفية والإعلامية</h2>
+
+    <p class="media-intro">
+      منشورات وتغطيات صحفية متعلقة بالمحامي بلال رباح مجيد النداوي،
+      للاطلاع على المواد المنشورة في المواقع الإعلامية.
+    </p>
+
+    <div class="media-grid">
+
+      <a class="media-card"
+         href="https://aljareda.net/nashr-f5f530704daaca84b1d8899d0bcce3c9/"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <i class="fas fa-newspaper"></i>
+        <h3>الجريدة الإخباري</h3>
+        <span>قراءة المقال المنشور</span>
+      </a>
+
+      <a class="media-card"
+         href="https://elhoranews.com/nashr-dbcb32692a9f7fc09e6d7cd908c0c5f4/"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <i class="fas fa-newspaper"></i>
+        <h3>الحرة نيوز</h3>
+        <span>قراءة المقال المنشور</span>
+      </a>
+
+      <a class="media-card"
+         href="https://alhadathalan.net/nashr-550c51ac928d1d183ba496dfabb90e6b/"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <i class="fas fa-newspaper"></i>
+        <h3>الحدث الآن الإخباري</h3>
+        <span>قراءة المقال المنشور</span>
+      </a>
+
+      <a class="media-card"
+         href="https://elbwaba.net/nashr-c296e2aaf5237f180a202b34e59514ec/"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <i class="fas fa-newspaper"></i>
+        <h3>البوابة دوت نت</h3>
+        <span>قراءة المقال المنشور</span>
+      </a>
+
     </div>
   </section>
 
   <section id="contact">
     <h2 class="section-title">تواصل معي</h2>
+
     <div class="contact-section">
       <div class="contact-grid">
-        <div class="contact-card"><i class="fas fa-phone-alt"></i><div class="info"><strong>رقم الهاتف 1</strong><a href="tel:07704570874">07704570874</a></div></div>
-        <div class="contact-card"><i class="fas fa-mobile-alt"></i><div class="info"><strong>رقم الهاتف 2</strong><a href="tel:07868680693">07868680693</a></div></div>
-        <div class="contact-card"><i class="fas fa-envelope"></i><div class="info"><strong>البريد الإلكتروني</strong><a href="mailto:bilalali721@gmail.com">bilalali721@gmail.com</a></div></div>
-        <div class="contact-card"><i class="fab fa-snapchat-ghost"></i><div class="info"><strong>Snapchat</strong><span>Sd0mm</span></div></div>
-        <div class="contact-card"><i class="fab fa-instagram"></i><div class="info"><strong>Instagram</strong><span>dl0v</span></div></div>
-        <div class="contact-card"><i class="fab fa-tiktok"></i><div class="info"><strong>TikTok</strong><span>law.bilalrabah</span></div></div>
-        <div class="contact-card"><i class="fab fa-facebook"></i><div class="info"><strong>Facebook</strong><span>حساب المحامي بلال النداوي</span></div></div>
+
+        <div class="contact-card">
+          <i class="fas fa-phone-alt"></i>
+          <div class="info">
+            <strong>رقم الهاتف 1</strong>
+            <a href="tel:07704570874">07704570874</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fas fa-mobile-alt"></i>
+          <div class="info">
+            <strong>رقم الهاتف 2</strong>
+            <a href="tel:07868680693">07868680693</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <div class="info">
+            <strong>البريد الإلكتروني</strong>
+            <a href="mailto:bilalali721@gmail.com">bilalali721@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fab fa-snapchat-ghost"></i>
+          <div class="info">
+            <strong>Snapchat</strong>
+            <span>Sd0mm</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fab fa-instagram"></i>
+          <div class="info">
+            <strong>Instagram</strong>
+            <span>dl0v</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fab fa-tiktok"></i>
+          <div class="info">
+            <strong>TikTok</strong>
+            <span>law.bilalrabah</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <i class="fab fa-facebook"></i>
+          <div class="info">
+            <strong>Facebook</strong>
+            <span>حساب المحامي بلال النداوي</span>
+          </div>
+        </div>
+
       </div>
-      <div style="text-align: center; margin-top: 2rem;">
-        <a href="mailto:bilalali721@gmail.com?subject=استشارة قانونية من الموقع" class="btn-mail"><i class="fas fa-paper-plane"></i> أرسل استشارتك عبر البريد</a>
+
+      <div style="text-align:center;margin-top:2rem;">
+        <a href="mailto:bilalali721@gmail.com?subject=استشارة قانونية من الموقع"
+           class="btn-mail">
+          <i class="fas fa-paper-plane"></i>
+          أرسل استشارتك عبر البريد
+        </a>
       </div>
+
     </div>
   </section>
+
 </div>
 
 <footer>
-  <p>© 2025 المحامي بلال رباح مجيد النداوي - جميع الحقوق محفوظة</p>
-  <p style="margin-top: 10px; font-size: 0.8rem;">عضو في <span class="footer-gold">نقابة المحامين العراقيين</span> – بغداد، العراق</p>
+  <p>© 2026 المحامي بلال رباح مجيد النداوي - جميع الحقوق محفوظة</p>
+
+  <p style="margin-top:10px;font-size:0.8rem;">
+    عضو في <span class="footer-gold">نقابة المحامين العراقيين</span>
+    – بغداد، العراق
+  </p>
 </footer>
 
-<div class="scroll-top" id="scrollTopBtn"><i class="fas fa-chevron-up"></i></div>
+<div class="scroll-top" id="scrollTopBtn">
+  <i class="fas fa-chevron-up"></i>
+</div>
 
 <script>
   const scrollBtn = document.getElementById('scrollTopBtn');
-  window.addEventListener('scroll', () => { window.scrollY > 400 ? scrollBtn.classList.add('show') : scrollBtn.classList.remove('show'); });
-  scrollBtn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) {
+      scrollBtn.classList.add('show');
+    } else {
+      scrollBtn.classList.remove('show');
+    }
+  });
+
+  scrollBtn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+
   document.querySelectorAll('.nav-links a, .hero-btn').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       const targetId = this.getAttribute('href');
+
       if (targetId && targetId.startsWith('#')) {
-        e.preventDefault();
         const target = document.querySelector(targetId);
-        if (target) target.scrollIntoView({ behavior: 'smooth' });
+
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
       }
     });
   });
 </script>
-  
-<section id="media-coverage" dir="rtl" style="padding:40px 20px;text-align:center;">
-  <h2>التغطية الصحفية والإعلامية</h2>
-  <p>جانب من التغطيات الصحفية المنشورة عن المحامي بلال رباح مجيد النداوي.</p>
-
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:950px;margin:25px auto;">
-
-    <a href="https://aljareda.net/nashr-f5f530704daaca84b1d8899d0bcce3c9/" target="_blank" rel="noopener noreferrer" style="display:block;padding:22px;border:1px solid #ccc;border-radius:12px;text-decoration:none;color:inherit;">
-      <h3>الجريدة الإخباري</h3>
-      <p>اقرأ المقال الصحفي</p>
-    </a>
-
-    <a href="https://elhoranews.com/nashr-dbcb32692a9f7fc09e6d7cd908c0c5f4/" target="_blank" rel="noopener noreferrer" style="display:block;padding:22px;border:1px solid #ccc;border-radius:12px;text-decoration:none;color:inherit;">
-      <h3>الحرة نيوز</h3>
-      <p>اقرأ المقال الصحفي</p>
-    </a>
-
-    <a href="https://alhadathalan.net/nashr-550c51ac928d1d183ba496dfabb90e6b/" target="_blank" rel="noopener noreferrer" style="display:block;padding:22px;border:1px solid #ccc;border-radius:12px;text-decoration:none;color:inherit;">
-      <h3>الحدث الآن الإخباري</h3>
-      <p>اقرأ المقال الصحفي</p>
-    </a>
-
-    <a href="https://elbwaba.net/nashr-c296e2aaf5237f180a202b34e59514ec/" target="_blank" rel="noopener noreferrer" style="display:block;padding:22px;border:1px solid #ccc;border-radius:12px;text-decoration:none;color:inherit;">
-      <h3>البوابة دوت نت</h3>
-      <p>اقرأ المقال الصحفي</p>
-    </a>
-
-  </div>
-</section>
 
 </body>
 </html>
